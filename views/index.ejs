@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image_Uploder</title>
+  <style>
+    .container{
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background-color: rgb(85, 182, 93);
+    }
+    .main{
+      background-color:rgb(206, 206, 153);
+      height: 400px;
+      width: 600px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    input{
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    #button{
+      background-color: aquamarine;
+      border-radius: 5px;
+      margin-top: 10%;
+    }
+  </style>
+</head>
+<body>
+      <div class="container">
+        <div class="main">
+              <h1>Image Uploader Project</h1>
+              <form action="/upload" method="post" enctype="multipart/form-data">
+                  <input type="file" name="file" placeholder="upload your image here ">
+                  <input id="button" type="submit">
+              </form>
+              <% if(url) { %>
+                <h2>Uploaded Image:</h2>
+                <img src="<%= url %>" alt="Uploaded Image" style="max-width: 60%; border-radius: 5px; height: 40%;"><% } %> 
+        </div>
+      </div>
+</body>
+</html>
